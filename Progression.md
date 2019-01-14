@@ -1,4 +1,6 @@
-This document explains the intended progression of Arcane Archives. Last updated for 0.1.3.
+Updated for 0.1.3
+***
+This document explains the intended progression of Arcane Archives. 
 
 ## Tier 0
 * Collect at least two ingots of gold and create a [[Radiant Resonator]].
